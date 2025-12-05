@@ -1,0 +1,29 @@
+input[type="radio"]:checked+label img {
+    opacity: 100;
+}
+
+main h1 {
+    font-family: Bricolage Grotesque;
+}
+
+/* Width */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #2e2e2e;
+    border-radius: 10px;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}
+
+/* Thumb hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
